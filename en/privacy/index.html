@@ -37,7 +37,7 @@
   <main>
   <div class="wrap doc">
     <h1>Privacy Policy</h1>
-    <p class="meta">Version 2026-11-18 &middot; Effective date: November 18, 2026</p>
+    <p class="meta">Version 2026-12-11 &middot; Effective date: December 11, 2026</p>
     <p>dcompanyservice ("we", "us") respects your privacy. This Privacy Policy explains how we handle information in our mobile game Soccerwarz and on this website (soccer-warz.com).</p>
     <div class="info">
       <p>Each version of this policy is identified by its effective date. Previous versions are available on request.</p>
@@ -57,7 +57,9 @@
       <tr><td>Guest login identifier</td><td>A random identifier created by the game on your device the first time you start it. It is not your device's hardware ID or advertising ID. You can play without an email address, phone number or real name.</td><td>Creating and recognizing your guest account, preventing abuse</td></tr>
       <tr><td>Device number (Android, hashed)</td><td>A one-way SHA-256 hash of your Android device number (ANDROID_ID). The original number is never sent to our server. It is not your advertising ID.</td><td>Reconnecting your guest account if you uninstall and reinstall the game on the same device (account continuity), preventing abuse. Deleted together with your account</td></tr>
       <tr><td>Google / Apple account link (optional)</td><td>When you link a Google or Apple account, the user identifier and email address provided by that service (for Apple, a relay address if you chose to hide your email). We never receive your password. To give the first-link reward only once, we keep an irreversible hash of the linked account identifier.</td><td>Signing back in to the same account after changing devices or reinstalling, preventing the first-link reward from being given twice</td></tr>
-      <tr><td>Terms consent record</td><td>The version of the terms you agreed to, the time of consent, and your game language</td><td>Confirming that you agreed to the Terms of Service and this Policy</td></tr>
+      <tr><td>Terms consent record</td><td>The version of the terms you agreed to, the time of consent, your game language, and whether you are under 18</td><td>Confirming that you agreed to the Terms of Service and this Policy, age-based feature limits</td></tr>
+      <tr><td>Age check at first launch</td><td>The age band (under 13 or under your country's parental-consent age, under 18, or 18 and over) determined from the age (a number) you pick in the first terms screen, and the time it was received. The number you pick is stored only on this device; only the age band is sent to our server. We never ask for your date of birth.</td><td>Age-based feature limits (free chat, nickname, friend features, personalized ads)</td></tr>
+      <tr><td>Store age signal (only where the law requires it, such as the US and Brazil)</td><td>The age band received through Google Play Age Signals or Apple Declared Age Range (18+, 13&ndash;17, under 13, or unknown &mdash; we never receive a date of birth or an exact age) and the time it was received, parental approval status (approval of significant changes, revocation of consent), and store identifiers used only to match revocation notices (Google Play install ID, App Store app transaction ID)</td><td>Legally required age assurance, age-based limits (random-item purchases in Brazil, free chat, nickname, friend features, personalized ads, payments), applying a parent's revocation of consent</td></tr>
       <tr><td>Profile</td><td>The nickname and profile icon you choose, and the friend code assigned to your account</td><td>Showing you to other players, letting friends find you</td></tr>
       <tr><td>Language</td><td>The language you use in the game</td><td>Showing in-game mail and notices in your language</td></tr>
       <tr><td>Country</td><td>The country estimated from your IP address when you first log in (two-letter country code), or your device region setting if it cannot be determined. It is set once and does not change. We do not store your precise location or the IP address itself for this purpose.</td><td>Showing a flag next to your nickname (you can hide it in Settings), statistics by country</td></tr>
@@ -132,6 +134,8 @@
       <tr><td>Rewarded ad confirmation records</td><td>30 days</td></tr>
       <tr><td>Stadium ad panel viewer records (account identifier and country)</td><td>180 days. Hourly totals contain no personal information and are kept without a time limit</td></tr>
       <tr><td>Records of the dates you played</td><td>2 years, for daily active player statistics</td></tr>
+      <tr><td>Store age signal (age band, parental approval status, store identifiers) and first-launch age band</td><td>As long as your account exists. Deleted with your account</td></tr>
+      <tr><td>Records of parental revocation and re-approval of consent</td><td>1 year</td></tr>
       <tr><td>Website page counts</td><td>Kept without a time limit, because only per-page, per-day totals are stored and they contain no personal information</td></tr>
     </table>
     <p><strong>Account deletion:</strong> when you ask us to delete your account, your account and the personal information linked to it are deleted 7 days after an in-game request, or within 30 days of an email request. See <a href="/en/delete-account/">Delete your Soccerwarz account</a>. Records kept by law, below, are an exception.</p>
@@ -154,6 +158,9 @@
 
     <h2>11. Children</h2>
     <p>Soccerwarz is not directed at children under 13. Where the law requires the consent of a parent or legal guardian to process a child's personal information (for example, for children under 14 in Korea, or below the age set by each EU country), we will obtain that consent or will not process the information. If you believe a child has provided us with personal information without appropriate consent, please contact us and we will delete it.</p>
+    <p>When you first start the game, the terms screen asks you to pick your age (a number). We never ask for your date of birth; the number stays only on your device, and only the age band is sent to our server. Where the law requires it, such as in the US and Brazil, we also receive the age band reported by the app store (Google Play or App Store). If the store age band and the age band you picked differ, the younger one is used for restrictions.</p>
+    <p>If you are under 13 (by the store signal or the age you picked), your nickname is an automatically assigned name only, friend requests and messages are blocked, creating a club and changing a club description are blocked, club chat is not available, and no personalized ads are shown. For users in the US aged 13&ndash;17, free-text club chat and messages are off by default, and you can turn them on in Settings. No personalized ads are shown to users under 18.</p>
+    <p>If a parent revokes consent through the app store, payments and free chat are blocked for that account. A parent can request access to or deletion of their child's information using the contact address below (<a href="mailto:contact@soccer-warz.com">contact@soccer-warz.com</a>).</p>
 
     <h2>12. International transfers</h2>
     <p>Our game servers and database are located in the Republic of Korea. If you use Soccerwarz from outside Korea, your information is transferred to Korea for processing. For users in the European Union, the European Commission has recognized Korea as providing an adequate level of data protection (adequacy decision of December 17, 2021). Information related to payments and advertising is also processed by Google and Apple, including in the United States.</p>
