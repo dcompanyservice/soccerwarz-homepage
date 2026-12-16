@@ -37,20 +37,22 @@
   <main>
   <div class="wrap doc">
     <h1>Drop Rates</h1>
-    <p class="meta">Updated 2026-11-24</p>
+    <p class="meta"><span data-rate="date">As of 2026-12-16</span></p>
+    <p><span data-rate="fail"></span></p>
     <p>Soccerwarz's randomized item is the character shard summon. The rates below are the same as the in-game [Rates] button. Results are decided on our server and the same rates apply to every player.</p>
     <h2>1. Character Shard Summon (standard)</h2>
-    <p>Price: 100 Diamonds for 1 pull · 900 Diamonds for 10. Each pull picks 1 of the 11 characters below with equal chance (9.0909% each), and the shard amount is decided by the table below.</p>
-    <p><strong>Characters</strong>: Warrior · Lancer · Archer · Monk · Worker · Minotaur · Troll · Panda · Slingshot Gnome · Hex Shaman · Spear Goblin</p>
-    <table class="rates"><thead><tr><th>Shards</th><th>Chance</th></tr></thead><tbody><tr><td>3</td><td>78.9%</td></tr><tr><td>5</td><td>20%</td></tr><tr><td>10</td><td>1%</td></tr><tr><td>30</td><td>0.1%</td></tr></tbody></table>
+    <p>Price: 100 Diamonds for 1 pull · 900 Diamonds for 10. Each pull picks 1 of the <span data-rate="count">11</span> characters below with equal chance (<span data-rate="each">9.0909</span>% each), and the shard amount is decided by the table below.</p>
+    <p><strong>Characters</strong>: <span data-rate="chars">Warrior · Lancer · Archer · Monk · Worker · Minotaur · Troll · Panda · Slingshot Gnome · Hex Shaman · Spear Goblin</span></p>
+    <p><span data-rate="next"></span></p>
+    <table class="rates"><thead><tr><th>Shards</th><th>Chance</th></tr></thead><tbody data-rate="shards"><tr><td>3</td><td>78.9%</td></tr><tr><td>5</td><td>20%</td></tr><tr><td>10</td><td>1%</td></tr><tr><td>30</td><td>0.1%</td></tr></tbody></table>
     <h2>2. Featured Summon</h2>
     <p>Same price as the standard summon (100 / 900 Diamonds). Each pull picks 1 of that period's featured characters with equal chance; shard amounts use the standard table. Featured characters and dates change every 2 weeks and are shown in-game on the Featured Summon panel and its [Rates] button.</p>
-    <p>Now (until Dec 3, 2026 22:00 KST): Lancer · Panda — 50% each. Next (Dec 3 – Dec 17): Troll · Monk — 50% each.</p>
+    <ul data-rate="pickup"><li>Now (2026-12-04 07:00 – 2026-12-18 07:00 KST): Troll · Slingshot Gnome — 50% each</li></ul>
     <h2>3. Daily Ad Summon</h2>
-    <p>Once per day, watch a rewarded ad to the end for 1 free pull (Premium Pass: no ad). Same characters as the standard summon (9.0909% each); shard amounts use the table below.</p>
-    <table class="rates"><thead><tr><th>Shards</th><th>Chance</th></tr></thead><tbody><tr><td>1</td><td>89.45%</td></tr><tr><td>2</td><td>10%</td></tr><tr><td>5</td><td>0.5%</td></tr><tr><td>15</td><td>0.05%</td></tr></tbody></table>
+    <p>Once per day, watch a rewarded ad to the end for 1 free pull (Premium Pass: no ad). Same characters as the standard summon (<span data-rate="each">9.0909</span>% each); shard amounts use the table below.</p>
+    <table class="rates"><thead><tr><th>Shards</th><th>Chance</th></tr></thead><tbody data-rate="ad"><tr><td>1</td><td>89.45%</td></tr><tr><td>2</td><td>10%</td></tr><tr><td>5</td><td>0.5%</td></tr><tr><td>15</td><td>0.05%</td></tr></tbody></table>
     <h2>4. Notes</h2>
-    <ul><li>30 shards create a character or raise its star rank. Shards of the same character stack.</li><li>If rates change, we update this page and the in-game [Rates] together and announce it in-game first.</li><li>Where summons are restricted by law (e.g. Brazil), a character exchange is offered instead.</li></ul>
+    <ul><li>30 shards create a character or raise its star rank. Shards of the same character stack.</li><li>When rates change, this page and the in-game [Rates] update together automatically, and new characters are announced in the in-game event window from 7 days before they are added.</li><li>Where summons are restricted by law (e.g. Brazil), a character exchange is offered instead.</li></ul>
   </div>
   </main>
 
@@ -60,6 +62,7 @@
       <div><a href="/en/support/">Support</a><a href="/en/terms/">Terms of Service</a><a href="/en/privacy/">Privacy Policy</a><a href="/en/delete-account/">Delete account</a><a href="mailto:contact@soccer-warz.com">contact@soccer-warz.com</a></div>
     </div>
   </footer>
+  <script src="/assets/rates.js?v=20261216" defer></script>
   <script src="/assets/track.js?v=20261022" defer></script>
 </body>
 </html>
